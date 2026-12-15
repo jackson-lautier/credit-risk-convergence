@@ -6,7 +6,10 @@
 
 This repository is intended as an online supplement to the manuscript:
 
-Lautier, J. P., Pozdnyakov, V., Yan, J. (2024). _On the convergence of credit risk in current consumer automobile loans_.  Journal of the Royal Statistical Society Series A: Statistics in Society, Accepted. [https://doi.org/10.1093/jrsssa/qnae137](https://doi.org/10.1093/jrsssa/qnae137)
+Jackson P Lautier, Vladimir Pozdnyakov, Jun Yan, On the convergence of credit
+risk in current consumer automobile loans, _Journal of the Royal Statistical
+Society Series A: Statistics in Society_, Volume 189, Issue 1, January 2026,
+Pages 196–221, [https://doi.org/10.1093/jrsssa/qnae137](https://doi.org/10.1093/jrsssa/qnae137)
 
 
 Please attribute any citations of this repository to the original
